@@ -1,0 +1,17 @@
+[package]
+label = "demo-app"
+version = "0.1.0"
+
+[package.sets]
+atom = "https://github.com/ekala-project/atom"
+home = ["https://github.com/nrdxp/home"]
+
+[compose.with.atom-nix]
+from = "atom"
+
+[deps.from.home]
+dev = "^0.1.1"
+hosts = "^0.1.1"
+
+[deps.direct.nix]
+nixpkgs = { git = "https://github.com/nixos/nixpkgs", ref = "nixpkgs-unstable" }
