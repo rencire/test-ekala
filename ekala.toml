@@ -2,6 +2,7 @@
 packages = [
   "demo-app",
   "demo-app2",
+  "demo-app3",
 ]
 
 [metadata]
