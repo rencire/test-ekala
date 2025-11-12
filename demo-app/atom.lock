@@ -6,6 +6,10 @@ version = 1
 tag = "atom"
 mirrors = ["https://github.com/ekala-project/atom"]
 
+[sets.f9a488b7db85be544ff5c5aaaaf7af0eaee72ad5]
+tag = "home"
+mirrors = ["https://github.com/nrdxp/home"]
+
 [locker]
 label = "nix-lock"
 version = "0.1.6"
@@ -23,3 +27,12 @@ rev = "f26bc47d27643580d14262c17533332f29e225b4"
 mirror = "https://github.com/ekala-project/atom"
 id = "r9ilp2p4bpkup8bejuqrg042m6ohc0rtcn2fks94otlrhnquhnv0"
 entry = "."
+
+[[deps]]
+type = "atom"
+label = "dev"
+version = "0.1.1"
+set = "f9a488b7db85be544ff5c5aaaaf7af0eaee72ad5"
+rev = "f05e434bd25df16f4c130cc054aaf6e9f48f05bc"
+mirror = "https://github.com/nrdxp/home"
+id = "vnqilfjbih91mq2f0jf9evtlnkpcf30r3ja9okcjgt9qfqjbev6g"
