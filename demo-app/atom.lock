@@ -45,3 +45,9 @@ set = "f9a488b7db85be544ff5c5aaaaf7af0eaee72ad5"
 rev = "ed7a3ff2b4c1e08adfe786047e003c9a0149e3b8"
 mirror = "https://github.com/nrdxp/home"
 id = "nei65m8kevs1l37b2eefu440k725fsj6pqj3mq3ob20sfhb64ud0"
+
+[[deps]]
+type = "nix+git"
+name = "nixpkgs"
+url = "https://github.com/nixos/nixpkgs"
+rev = "f6b44b2401525650256b977063dbcf830f762369"
