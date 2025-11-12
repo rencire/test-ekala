@@ -1,6 +1,5 @@
 [set]
 packages = [
-  "demo-app",
 ]
 
 [metadata]
