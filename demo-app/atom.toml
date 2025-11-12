@@ -11,3 +11,4 @@ from = "atom"
 
 [deps.from.home]
 dev = "^0.1.1"
+hosts = "^0.1.1"

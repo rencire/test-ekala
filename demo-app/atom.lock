@@ -36,3 +36,12 @@ set = "f9a488b7db85be544ff5c5aaaaf7af0eaee72ad5"
 rev = "f05e434bd25df16f4c130cc054aaf6e9f48f05bc"
 mirror = "https://github.com/nrdxp/home"
 id = "vnqilfjbih91mq2f0jf9evtlnkpcf30r3ja9okcjgt9qfqjbev6g"
+
+[[deps]]
+type = "atom"
+label = "hosts"
+version = "0.1.1"
+set = "f9a488b7db85be544ff5c5aaaaf7af0eaee72ad5"
+rev = "ed7a3ff2b4c1e08adfe786047e003c9a0149e3b8"
+mirror = "https://github.com/nrdxp/home"
+id = "nei65m8kevs1l37b2eefu440k725fsj6pqj3mq3ob20sfhb64ud0"
