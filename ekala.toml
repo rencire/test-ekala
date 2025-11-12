@@ -1,5 +1,7 @@
 [set]
-packages = []
+packages = [
+  "demo-app",
+]
 
 [metadata]
 tags = []
